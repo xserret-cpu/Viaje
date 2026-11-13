@@ -1,1 +1,3 @@
 # Viaje
+
+FASE 1:
