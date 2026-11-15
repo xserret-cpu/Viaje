@@ -1,6 +1,7 @@
 # Viaje
 
 FASE 1:
+
 1.
 Gmail: Servicio de correo electrónico para enviar y recibir mensajes. Público: Usuarios particulares, estudiantes y empresas.
 
