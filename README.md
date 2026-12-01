@@ -26,3 +26,18 @@ POP3 descarga los correos electrónicos desde el servidor a un único dispositiv
 
 FASE 2:
 
+<img width="694" height="789" alt="image" src="https://github.com/user-attachments/assets/523194dc-ed2b-4aa8-a712-0595165b7ca3" />
+<img width="1916" height="983" alt="Captura de pantalla de 2026-11-27 12-58-55" src="https://github.com/user-attachments/assets/d0547cdc-e1ce-4a1a-aa8c-f08deade8841" />
+
+SPF (Sender Policy Framework): Verifica qué servidores de correo están autorizados a enviar mensajes en nombre de un dominio para evitar suplantaciones.
+
+DKIM (DomainKeys Identified Mail): Añade una firma digital criptográfica al correo que garantiza que el mensaje no ha sido alterado durante el transporte.
+
+DMARC (Domain-based Message Authentication, Reporting and Conformance): Indica al servidor receptor qué debe hacer (aceptar, mandar a spam o rechazar) si un correo falla las comprobaciones anteriores de SPF o DKIM.
+
+
+<img width="698" height="686" alt="image" src="https://github.com/user-attachments/assets/8c82b8e1-f6b3-4059-a32b-dc446768369b" />
+<img width="1916" height="983" alt="Captura de pantalla de 2026-11-27 13-17-20" src="https://github.com/user-attachments/assets/72602380-5f85-4917-b636-07ac87ca918d" />
+
+**ENLACE DE LA RUTA DE MAPS**: https://www.google.com/maps/dir/Mil%C3%A0,+It%C3%A0lia/Ven%C3%A8cia,+It%C3%A0lia/Flor%C3%A8ncia,+It%C3%A0lia/Barcelona/@41.303105,7.0001332,7z/data=!4m26!4m25!1m5!1m1!1s0x4786c23238a2db95:0x30678022e667e50!2m2!1d9.181873!2d45.458626!1m5!1m1!1s0x477eb1daf1d63d89:0x7ba3c6f0bd92102f!2m2!1d12.3159547!2d45.440379!1m5!1m1!1s0x132a56a680d2d6ad:0x93d57917efc72a03!2m2!1d11.2576706!2d43.7699685!1m5!1m1!1s0x12a49816718e30e5:0x44b0fb3d4f47660a!2m2!1d2.1686496!2d41.3874374!3e0?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D
+
