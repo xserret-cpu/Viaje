@@ -36,8 +36,24 @@ DKIM (DomainKeys Identified Mail): Añade una firma digital criptográfica al co
 DMARC (Domain-based Message Authentication, Reporting and Conformance): Indica al servidor receptor qué debe hacer (aceptar, mandar a spam o rechazar) si un correo falla las comprobaciones anteriores de SPF o DKIM.
 
 
+
 <img width="698" height="686" alt="image" src="https://github.com/user-attachments/assets/8c82b8e1-f6b3-4059-a32b-dc446768369b" />
 <img width="1916" height="983" alt="Captura de pantalla de 2026-11-27 13-17-20" src="https://github.com/user-attachments/assets/72602380-5f85-4917-b636-07ac87ca918d" />
 
 **ENLACE DE LA RUTA DE MAPS**: https://www.google.com/maps/dir/Mil%C3%A0,+It%C3%A0lia/Ven%C3%A8cia,+It%C3%A0lia/Flor%C3%A8ncia,+It%C3%A0lia/Barcelona/@41.303105,7.0001332,7z/data=!4m26!4m25!1m5!1m1!1s0x4786c23238a2db95:0x30678022e667e50!2m2!1d9.181873!2d45.458626!1m5!1m1!1s0x477eb1daf1d63d89:0x7ba3c6f0bd92102f!2m2!1d12.3159547!2d45.440379!1m5!1m1!1s0x132a56a680d2d6ad:0x93d57917efc72a03!2m2!1d11.2576706!2d43.7699685!1m5!1m1!1s0x12a49816718e30e5:0x44b0fb3d4f47660a!2m2!1d2.1686496!2d41.3874374!3e0?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D
 
+<img width="1916" height="983" alt="Captura de pantalla 2026-11-27 193834" src="https://github.com/user-attachments/assets/a39a0ff0-7209-467e-98d2-c59c52ca2314" />
+
+<img width="1915" height="988" alt="Captura de pantalla 2026-11-27 195341" src="https://github.com/user-attachments/assets/8c56fa1e-8a79-4bb8-bcf9-60646b9a9546" />
+
+**ENLACE DE LA HOJA DE CALCULO**: https://docs.google.com/spreadsheets/d/1P4aWa_nVUZ34oeeQ5SExcPorwQQ0LfNVGUmYXEgzhZg/edit?usp=sharing
+
+<img width="1918" height="944" alt="Captura de pantalla 2026-11-27 200159" src="https://github.com/user-attachments/assets/38d577fc-632f-45eb-a9d5-8fd13a6a9807" />
+
+<img width="783" height="513" alt="Captura de pantalla 2026-12-02 134603" src="https://github.com/user-attachments/assets/e405fec7-176d-451a-933c-caa1047c4285" />
+
+<img width="1918" height="943" alt="Captura de pantalla 2026-11-27 200500" src="https://github.com/user-attachments/assets/6ca3ffcb-f4d8-43de-92f7-173852a9f5ce" />
+
+Fase 4 Tabla de comprobaciones:
+
+<img width="664" height="861" alt="image" src="https://github.com/user-attachments/assets/871ca88d-6716-45c5-a4ac-ba8e6587008a" />
