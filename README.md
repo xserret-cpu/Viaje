@@ -57,3 +57,5 @@ DMARC (Domain-based Message Authentication, Reporting and Conformance): Indica a
 Fase 4 Tabla de comprobaciones:
 
 <img width="664" height="861" alt="image" src="https://github.com/user-attachments/assets/871ca88d-6716-45c5-a4ac-ba8e6587008a" />
+
+Respuesta a la ùltima pregunta: La diferencia está en que si compartes una hoja de calculo con "Cualquiera que tenga el enlace", todo el mundo independientemente de quien sea, va a poder entrar si tiene el enlace correspondiente. Si solo lo compartes a unas personas en específico, solo a esas personas se les dará el permiso de ver la hoja de calculos, aunque puedan compartir ese enlace a los demás se le pedirá el permiso para verlo, que solo lo puede dar el admin de la hoja de calculos. 
